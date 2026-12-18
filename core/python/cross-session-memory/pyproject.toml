@@ -76,3 +76,6 @@ agent_directory = "app"
 [[tool.uv.index]]
 url = "https://pypi.org/simple/"
 default = true
+
+[tool.uv]
+override-dependencies = ["filelock>=4.2.1"]

@@ -75,3 +75,6 @@ build-backend = "hatchling.build"
 [[tool.uv.index]]
 url = "https://pypi.org/simple/"
 default = true
+
+[tool.uv]
+override-dependencies = ["litellm>=1.95.0"]
