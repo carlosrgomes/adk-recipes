@@ -31,7 +31,7 @@ dependencies = [
     "kfp>=2.16.0",
     "google-cloud-run>=0.16.0",
 ]
-requires-python = ">=3.11,<3.14"
+requires-python = ">=3.11.5,<3.14"
 
 
 [dependency-groups]
@@ -88,6 +88,9 @@ skip = "./locust_env/*,uv.lock,.venv,./frontend,**/*.ipynb,**/package-lock.json"
 [[tool.uv.index]]
 url = "https://pypi.org/simple/"
 default = true
+
+[tool.uv]
+override-dependencies = ["litellm>=1.95.0"]
 
 [build-system]
 requires = ["hatchling"]
