@@ -15,7 +15,7 @@ dependencies = [
     "pydantic-settings>=2.10.0",
     "python-dotenv>=1.0.1",
     "typing-extensions>=4.14.0",
-    "google-cloud-aiplatform[adk,agent-engines]>=1.93.0",
+    "google-cloud-aiplatform[adk,agent-engines]>=1.133.0",
 ]
 
 [dependency-groups]
